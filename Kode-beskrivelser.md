@@ -1,4 +1,6 @@
 # Følgende funktioner skal oprettes:
 
 ## getProductCategories()
-`fetch med return`
+`API: https://dummyjson.com/products`
+
+## getProductsByCategory()
